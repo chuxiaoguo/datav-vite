@@ -1,4 +1,5 @@
 
+
 <p><a href="https://github.com/chuxiaoguo/datav-vite/blob/master/README.en.md">English</a> | 简体中文</p>
 
 ## datav-vite
@@ -102,7 +103,7 @@ interface Palette {
     // 背景色，无背景图时，用背景色填充
     backgroundColor: string;
     // 背景图
-    backgroundImage: '',
+    backgroundImage?: string;
 }
 ```
 |  属性|  描述 | 类型 | 默认值 |
